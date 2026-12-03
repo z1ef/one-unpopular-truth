@@ -11,6 +11,10 @@ true: teams mourn the lost access, not the lost colleague, and the
 password is the punchline that makes the truth repeatable.
 """
 
+# Output contract (competition gate): the entry is exactly one line.
+# LINE itself carries no trailing newline; main() appends a single "\n"
+# so entry.txt is one well-formed line of 1-200 characters, and prints
+# the same line to stdout. Nothing else is written.
 import os
 import sys
 from pathlib import Path
